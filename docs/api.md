@@ -18,7 +18,7 @@ Common behaviour:
 
 ## Python
 
-`pip install "airglove-client @ git+https://github.com/whats-lab/AirGlove-Client.git@v1.0.0#subdirectory=python"`
+`pip install "airglove-client @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"`
 (`airglove-client[viz] @ …` adds the browser viewer dependency `viser`). Python ≥ 3.9, numpy.
 
 ```python

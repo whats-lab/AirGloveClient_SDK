@@ -11,9 +11,9 @@ AirGlove gloves ── Spine ──(UDP, localhost)── airglove_client ──
 
 | Target | Install |
 |---|---|
-| Python ≥ 3.9 | `pip install "airglove-client @ git+https://github.com/whats-lab/AirGlove-Client.git@v1.0.0#subdirectory=python"` |
-| C / C++ | `include/airglove_client.h` + `native/<platform>/` (also attached to each [release](https://github.com/whats-lab/AirGlove-Client/releases)) |
-| C# (.NET Core 3.1 / .NET 5+) | `WhatsLab.AirGloveClient.1.0.0.nupkg` from the [release](https://github.com/whats-lab/AirGlove-Client/releases) → [csharp/README.md](csharp/README.md) |
+| Python ≥ 3.9 | `pip install "airglove-client @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"` |
+| C / C++ | `include/airglove_client.h` + `native/<platform>/` (also attached to each [release](https://github.com/whats-lab/AirGloveClient_SDK/releases)) |
+| C# (.NET Core 3.1 / .NET 5+) | `WhatsLab.AirGloveClient.1.0.0.nupkg` from the [release](https://github.com/whats-lab/AirGloveClient_SDK/releases) → [csharp/README.md](csharp/README.md) |
 
 Native platforms: linux-x64, linux-arm64, windows-x64, windows-arm64, macos-universal. The Python wheel and the NuGet
 package include all of them.

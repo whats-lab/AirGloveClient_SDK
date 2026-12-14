@@ -1,7 +1,7 @@
 import argparse
 import time
 
-from airglove_client import Client, Side
+from airgloveclient_sdk import Client, Side
 
 
 def main():

@@ -10,7 +10,7 @@ from isaaccapture.retargeting_engine.interface import BaseRetargeter, OptionalTy
 from isaaccapture.retargeting_engine.tensor_types import FloatType, HandInput, HandInputIndex
 from isaaccapture.teleop_session_manager import TeleopSession, TeleopSessionConfig
 
-from airglove_client.viz import MetaHand, matrix_to_wxyz as _wxyz
+from airgloveclient_sdk.viz import MetaHand, matrix_to_wxyz as _wxyz
 
 SIDES = ("left", "right")
 

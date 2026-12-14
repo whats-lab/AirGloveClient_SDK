@@ -11,7 +11,7 @@ AirGlove gloves ── Spine ──(UDP, localhost)── airglove_client ──
 
 | Target | Install |
 |---|---|
-| Python ≥ 3.9 | `pip install "airglove-client @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"` |
+| Python ≥ 3.9 | `pip install "airgloveclient_sdk @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"` |
 | C / C++ | `include/airglove_client.h` + `native/<platform>/` (also attached to each [release](https://github.com/whats-lab/AirGloveClient_SDK/releases)) |
 | C# (.NET Core 3.1 / .NET 5+) | `WhatsLab.AirGloveClient.1.0.0.nupkg` from the [release](https://github.com/whats-lab/AirGloveClient_SDK/releases) → [csharp/README.md](csharp/README.md) |
 
@@ -23,7 +23,7 @@ The full API of every binding is in [docs/api.md](docs/api.md).
 ## Quick start
 
 ```python
-from airglove_client import Client, Side
+from airgloveclient_sdk import Client, Side
 
 with Client() as client:                           # listens on UDP 4040, Spine on 4042, pair 1
     frame = client.hand(Side.RIGHT)                # None until the first frame
@@ -88,7 +88,7 @@ client.SetHaptics(HandSide.Right, new[] { 0, 2, 0, 0, 0 });
 
 ## Examples
 
-`examples/python`: `print_hands.py`, `haptics.py`, `view_hands.py` (browser 3D view, `pip install "airglove-client[viz] @ …"`).
+`examples/python`: `print_hands.py`, `haptics.py`, `view_hands.py` (browser 3D view, `pip install "airgloveclient_sdk[viz] @ …"`).
 `examples/csharp/PrintHands`: prints joints, device status and alarms (`dotnet run -- [port] [spine_port] [pair]`; uses
 the package from `dist/`).
 `examples/isaaccapture/xr_hand_viewer.py`: IsaacCapture hands in the Python viewer.
@@ -96,7 +96,7 @@ the package from `dist/`).
 ## License
 
 Source and documentation: Apache-2.0 ([LICENSE](LICENSE)). Prebuilt `airglove_client` binaries:
-[LICENSE-BINARY.md](LICENSE-BINARY.md). The Meta OpenXR hand model under `python/airglove_client/viz/assets` is
+[LICENSE-BINARY.md](LICENSE-BINARY.md). The Meta OpenXR hand model under `python/airgloveclient_sdk/viz/assets` is
 derived from the Meta XR SDK hand (Oculus SDK License, see its NOTICE).
 
 Copyright © 2026 WHATs LAB Corp. (주식회사 왓츠랩)

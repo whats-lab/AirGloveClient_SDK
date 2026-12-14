@@ -18,11 +18,11 @@ Common behaviour:
 
 ## Python
 
-`pip install "airglove-client @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"`
-(`airglove-client[viz] @ …` adds the browser viewer dependency `viser`). Python ≥ 3.9, numpy.
+`pip install "airgloveclient_sdk @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"`
+(`airgloveclient_sdk[viz] @ …` adds the browser viewer dependency `viser`). Python ≥ 3.9, numpy.
 
 ```python
-from airglove_client import Client, Side
+from airgloveclient_sdk import Client, Side
 
 with Client(pair=1) as client:
     frame = client.hand(Side.RIGHT)
@@ -68,7 +68,7 @@ Native failures raise `AirGloveError` (a `RuntimeError`).
 Constants: `JOINT_COUNT` (26), `JOINT_NAMES`, `FINGER_COUNT` (5), `FINGER_NAMES`, `SPINE_PROTOCOL` (3),
 `DEFAULT_PAIR` (1). Set `AIRGLOVE_CLIENT_LIBRARY` to load another build of the native library.
 
-`airglove_client.viz`: `MetaHand(side, path=None)` skins the Meta OpenXR hand mesh (`bones(orientations, positions)`,
+`airgloveclient_sdk.viz`: `MetaHand(side, path=None)` skins the Meta OpenXR hand mesh (`bones(orientations, positions)`,
 `skin(orientations, positions)`); `matrix_to_wxyz(R)`.
 
 Examples: `examples/python/print_hands.py`, `haptics.py`, `view_hands.py` (needs `[viz]`).

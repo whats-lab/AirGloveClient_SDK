@@ -45,8 +45,8 @@ jobs:
         run: |
           cd "$RUNNER_TEMP"
           python - <<'PY'
-          import airglove_client, platform
-          from airglove_client import Client, Side
+          import airgloveclient_sdk, platform
+          from airgloveclient_sdk import Client, Side
           with Client(listen_port=47640, spine_port=47642) as client:
               assert client.hand(Side.LEFT) is None
               client.set_haptics(Side.RIGHT, [0, 1, 2, 3, 0])

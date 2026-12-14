@@ -19,6 +19,6 @@ with Client(pair=1) as client:                     # UDP 4040, Spine on 4042
     client.set_haptics(Side.RIGHT, [0, 2, 0, 0, 0])
 ```
 
-API reference: [docs/api.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/master/docs/api.md#python).
-Hand data conventions: [docs/hand_data.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/master/docs/hand_data.md).
-Examples: [examples/python](https://github.com/whats-lab/AirGloveClient_SDK/tree/master/examples/python).
+API reference: [docs/api.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/main/docs/api.md#python).
+Hand data conventions: [docs/hand_data.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/main/docs/hand_data.md).
+Examples: [examples/python](https://github.com/whats-lab/AirGloveClient_SDK/tree/main/examples/python).

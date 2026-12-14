@@ -26,6 +26,6 @@ if (client.TryGetHand(HandSide.Right, frame) && frame.AgeSeconds < 0.2)
 client.SetHaptics(HandSide.Right, new[] { 0, 2, 0, 0, 0 });
 ```
 
-API reference: [docs/api.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/master/docs/api.md#c-net).
-Hand data conventions: [docs/hand_data.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/master/docs/hand_data.md).
-Example: [examples/csharp](https://github.com/whats-lab/AirGloveClient_SDK/tree/master/examples/csharp).
+API reference: [docs/api.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/main/docs/api.md#c-net).
+Hand data conventions: [docs/hand_data.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/main/docs/hand_data.md).
+Example: [examples/csharp](https://github.com/whats-lab/AirGloveClient_SDK/tree/main/examples/csharp).

@@ -9,19 +9,19 @@ ROOT = Path(__file__).resolve().parents[1]
 NATIVE = ROOT / "native"
 COPIES = {
     "linux-x64/libairglove_client.so": [
-        "python/airglove_client/_lib/linux-x64/libairglove_client.so",
+        "python/airgloveclient_sdk/_lib/linux-x64/libairglove_client.so",
     ],
     "linux-arm64/libairglove_client.so": [
-        "python/airglove_client/_lib/linux-arm64/libairglove_client.so",
+        "python/airgloveclient_sdk/_lib/linux-arm64/libairglove_client.so",
     ],
     "windows-x64/airglove_client.dll": [
-        "python/airglove_client/_lib/windows-x64/airglove_client.dll",
+        "python/airgloveclient_sdk/_lib/windows-x64/airglove_client.dll",
     ],
     "windows-arm64/airglove_client.dll": [
-        "python/airglove_client/_lib/windows-arm64/airglove_client.dll",
+        "python/airgloveclient_sdk/_lib/windows-arm64/airglove_client.dll",
     ],
     "macos-universal/libairglove_client.dylib": [
-        "python/airglove_client/_lib/macos-universal/libairglove_client.dylib",
+        "python/airgloveclient_sdk/_lib/macos-universal/libairglove_client.dylib",
     ],
 }
 

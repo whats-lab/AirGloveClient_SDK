@@ -1,16 +1,16 @@
-# airglove-client
+# airgloveclient_sdk
 
 Python binding of the AirGlove client: receives 26 OpenXR hand joints per hand from the Spine app and sends finger
 haptics. The wheel bundles the native library for linux-x64/arm64, windows-x64/arm64 and macOS. Requires Spine 3.0.0
 or later (OSC protocol 3).
 
 ```bash
-pip install "airglove-client @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"
-pip install "airglove-client[viz] @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"   # + viser viewer
+pip install "airgloveclient_sdk @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"
+pip install "airgloveclient_sdk[viz] @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"   # + viser viewer
 ```
 
 ```python
-from airglove_client import Client, Side
+from airgloveclient_sdk import Client, Side
 
 with Client(pair=1) as client:                     # UDP 4040, Spine on 4042
     frame = client.hand(Side.RIGHT)                # HandFrame or None

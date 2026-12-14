@@ -4,8 +4,8 @@ import time
 import numpy as np
 import viser
 
-from airglove_client import Client, Side
-from airglove_client.viz import MetaHand, matrix_to_wxyz
+from airgloveclient_sdk import Client, Side
+from airgloveclient_sdk.viz import MetaHand, matrix_to_wxyz
 
 
 class HandView:

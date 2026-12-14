@@ -1,7 +1,7 @@
 import argparse
 import time
 
-from airglove_client import JOINT_NAMES, SPINE_PROTOCOL, Client, Side
+from airgloveclient_sdk import JOINT_NAMES, SPINE_PROTOCOL, Client, Side
 
 
 def main():

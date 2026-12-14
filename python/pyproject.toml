@@ -23,7 +23,7 @@ classifiers = [
 viz = ["viser"]
 
 [project.urls]
-Homepage = "https://github.com/whats-lab/AirGlove-Client"
+Homepage = "https://github.com/whats-lab/AirGloveClient_SDK"
 
 [tool.setuptools.packages.find]
 include = ["airglove_client*"]

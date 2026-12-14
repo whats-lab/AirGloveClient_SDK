@@ -5,8 +5,8 @@ haptics. The wheel bundles the native library for linux-x64/arm64, windows-x64/a
 or later (OSC protocol 3).
 
 ```bash
-pip install "airglove-client @ git+https://github.com/whats-lab/AirGlove-Client.git@v1.0.0#subdirectory=python"
-pip install "airglove-client[viz] @ git+https://github.com/whats-lab/AirGlove-Client.git@v1.0.0#subdirectory=python"   # + viser viewer
+pip install "airglove-client @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"
+pip install "airglove-client[viz] @ git+https://github.com/whats-lab/AirGloveClient_SDK.git@v1.0.0#subdirectory=python"   # + viser viewer
 ```
 
 ```python
@@ -19,6 +19,6 @@ with Client(pair=1) as client:                     # UDP 4040, Spine on 4042
     client.set_haptics(Side.RIGHT, [0, 2, 0, 0, 0])
 ```
 
-API reference: [docs/api.md](https://github.com/whats-lab/AirGlove-Client/blob/master/docs/api.md#python).
-Hand data conventions: [docs/hand_data.md](https://github.com/whats-lab/AirGlove-Client/blob/master/docs/hand_data.md).
-Examples: [examples/python](https://github.com/whats-lab/AirGlove-Client/tree/master/examples/python).
+API reference: [docs/api.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/master/docs/api.md#python).
+Hand data conventions: [docs/hand_data.md](https://github.com/whats-lab/AirGloveClient_SDK/blob/master/docs/hand_data.md).
+Examples: [examples/python](https://github.com/whats-lab/AirGloveClient_SDK/tree/master/examples/python).

@@ -9,7 +9,7 @@
     <Authors>WHATs LAB Corp</Authors>
     <Description>AirGlove hand tracking (26 OpenXR hand joints) and finger haptics from the Spine app.</Description>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/whats-lab/AirGlove-Client</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/whats-lab/AirGloveClient_SDK</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <LangVersion>8.0</LangVersion>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>

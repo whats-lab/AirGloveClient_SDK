@@ -79,7 +79,7 @@ client.SetHaptics(HandSide.Right, new[] { 0, 2, 0, 0, 0 });
 
 - Joints are in OpenXR `XrHandJointEXT` order and axes, relative to the wrist (the wrist joint is the identity),
   metres. Place the hand in your scene with your own wrist pose. Joint table and engine axis conversions: [docs/hand_data.md](docs/hand_data.md).
-- The wrist value (`wrist()`, `agc_get_wrist`, …) is the raw back-of-hand IMU quaternion `[y, x, z, -w]`, not a wrist
+- The wrist value (`wrist()`, `agc_get_wrist`, …) is the back-of-hand rotation with its rotation axes aligned, not a wrist
   pose.
 - Spine sends no sequence number or timestamp. `seq` counts frames received by the client and `sender_time_us` is the
   client's receive time.

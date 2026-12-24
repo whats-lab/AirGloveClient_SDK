@@ -31,9 +31,9 @@ Each joint is `[qx, qy, qz, qw, px, py, pz, radius]` (C layout: 26 × 8 floats).
 
 ## Wrist orientation
 
-**Not a world wrist pose.** Since airglove_client 0.4.0 the wrist value is the raw quaternion of the glove's
-back-of-hand (dorsum) IMU exactly as Spine sends it: the sensor's `[w, x, y, z]` reordered to `[y, x, z, -w]`, not
-normalised and not converted to OpenXR or engine axes. Its frame is the IMU's own; it arrives on every raw glove frame, independently
+**Not a world wrist pose.** Since airglove_client 0.4.0 the wrist value is the rotation of the back of
+the hand as a quaternion (xyzw), with its rotation axes aligned by Spine. The client passes it through unchanged: it is not
+normalised, and the axes are not the OpenXR joint axes or engine axes. It arrives on every raw glove frame, independently
 of the joints. Use it only together with your own sensor-to-world alignment.
 
 ## Engines

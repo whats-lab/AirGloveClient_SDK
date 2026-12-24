@@ -34,7 +34,7 @@ def main():
                       f"index_tip=({x:+.3f}, {y:+.3f}, {z:+.3f}) m")
                 wrist = client.wrist(side)
                 if wrist is not None:
-                    print(f"{'':5s}  dorsum sensor raw [y, x, z, -w] = {[round(float(v), 3) for v in wrist.orientation]}")
+                    print(f"{'':5s}  back-of-hand rotation (xyzw) = {[round(float(v), 3) for v in wrist.orientation]}")
             for alarm in client.alarms():
                 print(f"alarm: {alarm.code} ({alarm.side.name.lower() if alarm.side is not None else '-'})")
             time.sleep(1.0 / args.rate)

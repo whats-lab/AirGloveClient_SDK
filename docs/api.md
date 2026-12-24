@@ -60,7 +60,7 @@ Native failures raise `AirGloveError` (a `RuntimeError`).
 | Type | Fields |
 |---|---|
 | `HandFrame` | `orientations (26, 4)` xyzw, `positions (26, 3)` m, `radii (26,)` m, `valid (26,)` bool, `seq`, `sender_time_us`, `age_s` |
-| `WristFrame` | `orientation (4,)`: raw back-of-hand IMU quaternion `[y, x, z, -w]`, not a world pose; `seq`, `sender_time_us`, `age_s` |
+| `WristFrame` | `orientation (4,)`: back-of-hand rotation (xyzw) with its rotation axes aligned, not a world pose; `seq`, `sender_time_us`, `age_s` |
 | `DeviceStatus` | `left_connected`, `right_connected`, `age_s` |
 | `Alarm` | `code` (`RESTART`, `ATLAS_DEVICE_ERROR`), `side` (`Side`) |
 | `Side` | `LEFT = 0`, `RIGHT = 1` |
@@ -87,7 +87,7 @@ Return codes: `AGC_FRESH` (1) data returned, `AGC_NONE` (0) nothing received yet
 | `agc_create_pair(…, pair)` | same, with the pair |
 | `agc_destroy(client)` | |
 | `agc_get_hand(client, side, joints, capacity, joint_valid, seq, sender_time_us, age_s)` | `joints`: 208 floats (26 × `qx qy qz qw px py pz radius`), `capacity` ≥ `AGC_HAND_FLOATS`; `joint_valid`: 26 bytes |
-| `agc_get_wrist(client, side, orientation_xyzw, seq, sender_time_us, age_s)` | raw dorsum IMU quaternion `[y, x, z, -w]` |
+| `agc_get_wrist(client, side, orientation_xyzw, seq, sender_time_us, age_s)` | back-of-hand rotation (xyzw) with its rotation axes aligned |
 | `agc_get_device_status(client, left_connected, right_connected, age_s)` | |
 | `agc_get_spine_alive(client, age_s)` | |
 | `agc_get_spine_protocol(client, version, age_s)` | `version` = `AGC_SPINE_PROTOCOL` (3) |
@@ -143,7 +143,7 @@ Package `WhatsLab.AirGloveClient` (`netstandard2.0`; native libraries for .NET C
 | Member | |
 |---|---|
 | `bool TryGetHand(HandSide side, HandFrame frame)` | fills `frame` |
-| `bool TryGetWrist(HandSide side, float[] orientationXyzw, out double ageSeconds)` | raw dorsum IMU quaternion |
+| `bool TryGetWrist(HandSide side, float[] orientationXyzw, out double ageSeconds)` | back-of-hand rotation (xyzw) with its rotation axes aligned |
 | `bool TryGetDeviceStatus(out bool leftConnected, out bool rightConnected)` | |
 | `bool TryGetSpineAlive(out double ageSeconds)` | with per-pair ports Spine replies only on the pair's port |
 | `bool TryGetSpineProtocol(out int version, out double ageSeconds)` | |
